@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Davao Metro Shuttle</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            line-height: 1.6;
+        }
+
+        header {
+            background: #0a3d62;
+            color: #fff;
+            padding: 15px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h1 {
+            font-size: 24px;
+        }
+
+        nav a {
+            color: #fff;
+            margin-left: 20px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .hero {
+            height: 90vh;
+            background: url('https://images.unsplash.com/photo-1544620347-c4fd4a3d5957') no-repeat center/cover;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+        }
+
+        .hero h2 {
+            font-size: 48px;
+            margin-bottom: 10px;
+        }
+
+        .hero p {
+            font-size: 20px;
+            margin-bottom: 20px;
+        }
+
+        .btn {
+            background: #27ae60;
+            padding: 12px 25px;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 5px;
+            font-size: 18px;
+        }
+
+        .section {
+            padding: 60px 50px;
+            text-align: center;
+        }
+
+        .features {
+            display: flex;
+            justify-content: space-around;
+            margin-top: 30px;
+        }
+
+        .feature {
+            width: 30%;
+            padding: 20px;
+            background: #f4f4f4;
+            border-radius: 10px;
+        }
+
+        .feature h3 {
+            margin-bottom: 10px;
+            color: #0a3d62;
+        }
+
+        footer {
+            background: #0a3d62;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        @media (max-width: 768px) {
+            .features {
+                flex-direction: column;
+            }
+
+            .feature {
+                width: 100%;
+                margin-bottom: 20px;
+            }
+
+            .hero h2 {
+                font-size: 32px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Davao Metro Shuttle</h1>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Routes</a>
+        <a href="#">Schedule</a>
+        <a href="#">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div>
+        <h2>Fast & Reliable Shuttle Service</h2>
+        <p>Connecting Davao City with comfort and convenience</p>
+        <a href="#" class="btn">View Routes</a>
+    </div>
+</section>
+
+<section class="section">
+    <h2>Why Choose Us?</h2>
+    <div class="features">
+        <div class="feature">
+            <h3>On-Time Trips</h3>
+            <p>We ensure timely departures and arrivals for your daily commute.</p>
+        </div>
+        <div class="feature">
+            <h3>Comfortable Rides</h3>
+            <p>Modern air-conditioned shuttles for a smooth journey.</p>
+        </div>
+        <div class="feature">
+            <h3>Affordable Fares</h3>
+            <p>Budget-friendly pricing for students, workers, and travelers.</p>
+        </div>
+    </div>
+</section>
+
+<section class="section" style="background:#f9f9f9;">
+    <h2>Popular Routes</h2>
+    <p>Davao City • Panabo • Tagum • Digos</p>
+</section>
+
+<footer>
+    <p>&copy; 2026 Davao Metro Shuttle. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
